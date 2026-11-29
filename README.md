@@ -130,6 +130,7 @@ Languages and voices:
 - [tiny-voca-ja](https://github.com/gachimoto-code/tiny-voca-ja): Japanese, two voices, trained on synthetic speech only.
 - [tiny-voca-zh](https://github.com/xiaoliukuailiu/tiny-voca-zh): Mandarin Chinese, two voices, trained on synthetic speech only.
 - [tiny-voca-zh](https://github.com/blue-buff/tiny-voca-zh): Chinese, with male (`M`) and female (`F`) voices and a dedicated Chinese text front end.
+- [tiny-voca-vi](https://github.com/datmt/tiny-voca-vi): Vietnamese, a Northern female voice, with rule-based text to phonemes and a [browser demo](https://huggingface.co/spaces/datmt24/tiny-voca-vi).
 - [slyszeglosy](https://github.com/damaon/slyszeglosy): Polish.
 - [tiny-voca-ru](https://github.com/yilbegan/tiny-voca-ru): Russian, with a [browser demo](https://huggingface.co/spaces/egnch/tiny-voca-ru-demo).
 - [tiny-voca-gr](https://huggingface.co/ComputationalLinguisticsPlatform/tiny-voca-gr): Modern Greek, a male and a female voice.
