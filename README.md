@@ -145,7 +145,7 @@ Languages and voices:
 - [tiny-broca](https://huggingface.co/brenorb/tiny-broca): Brazilian Portuguese, two voices, reads letters with no dictionary, with a [browser demo](https://tiny-broca-demo.pages.dev).
 - [tiny-voca PT-PT](https://huggingface.co/joserui/tiny-voca-pt-pt): European Portuguese, two voices, trained from scratch on 22.8 hours of synthetic speech, with a rule-based phonemizer and a [browser demo](https://joseruimemory.github.io/tiny-voca-pt-pt/).
 - [tiny-voca Arabic](https://github.com/BenkadourKhaled/tiny-voca/tree/arabic-halabi-f2): Modern Standard Arabic, trained on a CPU from the Arabic Speech Corpus.
-- [tiny-voca-ar](https://huggingface.co/abdullah/tiny-voca-ar): Modern Standard Arabic, an early version with a [browser demo](https://tiny-voca-ar-site.pages.dev).
+- [tiny-voca-ar](https://github.com/abodacs/tiny-voca-ar): Modern Standard Arabic, reads fully diacritized text, two voices, with a [browser demo](https://tiny-voca-ar-site.pages.dev) of the first version.
 - [tiny-voca-arabic](https://huggingface.co/oddadmix/tiny-voca-arabic): Modern Standard Arabic, trained from scratch, with a [browser demo](https://huggingface.co/spaces/oddadmix/tiny-voca-arabic).
 - [tiny-voca-he](https://github.com/buzagloidan/tiny-voca-he): Hebrew, one male voice, with a browser demo.
 - [pitput](https://huggingface.co/useless-ai/pitput): Hebrew, eight delivery styles and expression tags like laughs and sighs, for research use only.
