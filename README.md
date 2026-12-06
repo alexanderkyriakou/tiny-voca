@@ -122,6 +122,7 @@ Languages and voices:
 - [tiny-voca-nl](https://github.com/tetsuo/tiny-voca-nl): Dutch, one voice, trained from scratch on an M4 Pro in about 5 hours, with a [browser demo](https://huggingface.co/spaces/xxy998/tiny-voca-nl).
 - [tiny-voca-it](https://github.com/carbogninalberto/tiny-voca-it): Italian.
 - [vocina](https://github.com/OfficinePixel/vocina): Italian, with a browser demo.
+- [Aria](https://github.com/manuel-ds/aria-tts): Italian, one voice that picks its emotion from the text, with a [browser demo](https://huggingface.co/spaces/manueldona/aria-tts).
 - [zerre-tts](https://github.com/erkinemreta1/zerre-tts): Turkish.
 - [clarvia-tts-tiny](https://huggingface.co/wite-tech/clarvia-tts-tiny): Turkish, ten voices, with its own [phonemizer](https://huggingface.co/wite-tech/clarvia-phonemizer) for numbers, dates and money.
 - [tiny-voca-uzbek-navoiy](https://huggingface.co/Inomjonov/tiny-voca-uzbek-navoiy): Uzbek, one male voice, trained from scratch on 7.7 hours of Navoiy-generated speech.
